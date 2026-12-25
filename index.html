@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101820">
+    <meta name="theme-color" content="#10181B">
 
     <title>Terrathi | Coming Soon</title>
 
@@ -19,31 +19,82 @@
             display: grid;
             place-items: center;
             font-family: Arial, sans-serif;
-            background: #101820;
-            color: #ffffff;
+            background: #10181B;
             text-align: center;
             padding: 24px;
+        }
+
+        main {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .logo {
+            width: 100px;
+            height: 70px;
+            margin-bottom: 15px;
         }
 
         h1 {
             font-size: clamp(3rem, 10vw, 6rem);
             letter-spacing: 8px;
             margin: 0;
-            color: #d4af37;
+            color: #C88B65;
         }
 
-        p {
-            color: #b8c0cc;
+        .coming-soon {
+            color: #C8B8A2;
             font-size: 1.2rem;
             letter-spacing: 3px;
+            margin-top: 30px;
+        }
+
+        .tagline {
+            color: #A8A78D;
+            font-size: 1rem;
+            font-style: italic;
+            letter-spacing: 2px;
+            margin-top: 15px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
     </style>
 </head>
 
 <body>
     <main>
+        <svg class="logo"
+             viewBox="0 0 120 80"
+             aria-hidden="true">
+
+            <g stroke="#C88B65"
+               stroke-width="3.5"
+               fill="none"
+               stroke-linecap="round"
+               stroke-linejoin="round">
+
+                <circle cx="37" cy="40" r="17"/>
+                <circle cx="37" cy="40" r="7"/>
+
+                <path d="M54 40 H94
+                         M78 40 V52 H88 V40
+                         M94 40 V48 H103"/>
+            </g>
+        </svg>
+
         <h1>TERRATHI</h1>
-        <p>COMING SOON</p>
+
+        <p class="coming-soon">COMING SOON</p>
+
+        <p class="tagline">Where Dreams Come True.</p>
     </main>
 </body>
 </html>
