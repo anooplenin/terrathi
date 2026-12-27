@@ -1,100 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10181B">
-
-    <title>Terrathi | Coming Soon</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: grid;
-            place-items: center;
-            font-family: Arial, sans-serif;
-            background: #10181B;
-            text-align: center;
-            padding: 24px;
-        }
-
-        main {
-            animation: fadeIn 1.5s ease-in-out;
-        }
-
-        .logo {
-            width: 100px;
-            height: 70px;
-            margin-bottom: 15px;
-        }
-
-        h1 {
-            font-size: clamp(3rem, 10vw, 6rem);
-            letter-spacing: 8px;
-            margin: 0;
-            color: #C88B65;
-        }
-
-        .coming-soon {
-            color: #C8B8A2;
-            font-size: 1.2rem;
-            letter-spacing: 3px;
-            margin-top: 30px;
-        }
-
-        .tagline {
-            color: #A8A78D;
-            font-size: 1rem;
-            font-style: italic;
-            letter-spacing: 2px;
-            margin-top: 15px;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(12px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Terrathi — considered fashion for men and women in Qatar.">
+    <title>Terrathi | Considered fashion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
 </head>
 
 <body>
-    <main>
-        <svg class="logo"
-             viewBox="0 0 120 80"
-             aria-hidden="true">
-
-            <g stroke="#C88B65"
-               stroke-width="3.5"
-               fill="none"
-               stroke-linecap="round"
-               stroke-linejoin="round">
-
-                <circle cx="37" cy="40" r="17"/>
-                <circle cx="37" cy="40" r="7"/>
-
-                <path d="M54 40 H94
-                         M78 40 V52 H88 V40
-                         M94 40 V48 H103"/>
-            </g>
-        </svg>
-
-        <h1>TERRATHI</h1>
-
-        <p class="coming-soon">COMING SOON</p>
-
-        <p class="tagline">Where Dreams Come True.</p>
+    <header class="header"><a class="brand" href="#home" aria-label="Terrathi home">TERRATHI</a>
+        <nav aria-label="Main navigation"><a href="#women">Women</a><a href="#men">Men</a><a href="#about">About</a></nav>
+        <button id="menu" aria-expanded="false" aria-controls="mobile">Menu</button>
+    </header>
+    <nav id="mobile" hidden aria-label="Mobile navigation"><a href="#women">Women</a><a href="#men">Men</a><a href="#about">About</a></nav>
+    <main id="home">
+        <section class="hero">
+            <div class="hero-art" aria-hidden="true"><span>01 / TERRATHI</span></div>
+            <div class="hero-copy">
+                <p class="eyebrow">QATAR · EVERYDAY, REFINED</p>
+                <h1>Wear what<br>feels like you.</h1>
+                <p>Considered style for women and men.</p><a class="link" href="#collections">Explore collections ↗</a></div>
+        </section>
+        <section id="collections" class="collections">
+            <div class="section-title">
+                <h2>Two ways to make it yours.</h2>
+                <p>Discover your direction.</p>
+            </div>
+            <div class="cards">
+                <article id="women">
+                    <div class="art women" role="img" aria-label="Placeholder for women's collection photography"><span>01 / WOMEN</span></div>
+                    <h3>For her.</h3>
+                    <p>Quiet confidence. Everyday elegance.</p><a class="link" href="#contact">Enquire about women’s collection ↗</a></article>
+                <article id="men">
+                    <div class="art men" role="img" aria-label="Placeholder for men's collection photography"><span>02 / MEN</span></div>
+                    <h3>For him.</h3>
+                    <p>Effortless lines. Intentional essentials.</p><a class="link" href="#contact">Enquire about men’s collection ↗</a></article>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <p class="eyebrow">THE TERRATHI APPROACH</p>
+            <h2>Less noise.<br>More intention.</h2>
+            <p>Style is not about saying more. It is about choosing well.</p>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Let’s stay in touch.</h2>
+            <p>Questions about our collections? Reach out at <a href="mailto:hello@terrathi.com">hello@terrathi.com</a>.</p>
+        </section>
     </main>
+    <footer><a class="brand" href="#home">TERRATHI</a>
+        <p>Doha, Qatar</p>
+        <p>© <span id="year">2026</span> Terrathi.</p>
+    </footer>
 </body>
+
 </html>
